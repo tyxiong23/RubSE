@@ -1,6 +1,6 @@
 # RubSE: Rubrics as Visual-Repair Context for Self-Evolving UI-to-Code Generation
 
-[Paper](https://arxiv.org/abs/2608.24138) · [Project page](https://tyxiong23.github.io/rubse)
+[Paper](https://arxiv.org/abs/2608.24138) · [Project page](https://tyxiong23.github.io/rubse) · [NeurIPS'26 LCFM poster](assets/rubse-lcfm26-poster.pdf)
 
 ![RubSE method overview](assets/method.png)
 
